@@ -1,0 +1,15 @@
+{
+  "name": "ammfed",
+  "version": "1.0.0",
+  "title": "Claude quota",
+  "placement": {
+    "x": "right",
+    "y": "top"
+  },
+  "reads": [
+    "quota.snapshot"
+  ],
+  "actions": [
+    "refresh-usage"
+  ]
+}
